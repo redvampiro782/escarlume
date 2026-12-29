@@ -7,8 +7,20 @@ export SCRIPT_DIR
 set_keys() {
     local dir="$SCRIPT_DIR/keys"
     mkdir -p "$dir"
-    printf '%s' "$LOCAL_TEST_JKS" | base64 -d > "$dir/local.properties"
-    printf '%s' "$STORE_TEST_JKS" | base64 -d > "$dir/test.jks"
+    if [ -n "${LOCAL_TEST_JKS:-}" ] && [ -n "${STORE_TEST_JKS:-}" ]; then
+        printf '%s' "$LOCAL_TEST_JKS" | base64 -d > "$dir/local.properties"
+        printf '%s' "$STORE_TEST_JKS" | base64 -d > "$dir/test.jks"
+    else
+        # Kairuma fork: no signing secrets configured yet. Generate a
+        # throwaway proof key so the build can finish; replace with the
+        # real Kairuma keystore via secrets before any public release.
+        local pass="kairuma-proof"
+        keytool -genkeypair -keystore "$dir/test.jks" -storepass "$pass" \
+            -keypass "$pass" -alias kairuma -keyalg RSA -keysize 2048 \
+            -validity 3650 -dname "CN=Kairuma" > /dev/null 2>&1
+        printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=kairuma\n' \
+            "$pass" "$pass" > "$dir/local.properties"
+    fi
     unset LOCAL_TEST_JKS STORE_TEST_JKS
 }
 
