@@ -11,14 +11,14 @@ set_keys() {
         printf '%s' "$LOCAL_TEST_JKS" | base64 -d > "$dir/local.properties"
         printf '%s' "$STORE_TEST_JKS" | base64 -d > "$dir/test.jks"
     else
-        # Kairuma fork: no signing secrets configured yet. Generate a
+        # Escarlume fork: no signing secrets configured yet. Generate a
         # throwaway proof key so the build can finish; replace with the
-        # real Kairuma keystore via secrets before any public release.
-        local pass="kairuma-proof"
+        # real Escarlume keystore via secrets before any public release.
+        local pass="escarlume-proof"
         keytool -genkeypair -keystore "$dir/test.jks" -storepass "$pass" \
-            -keypass "$pass" -alias kairuma -keyalg RSA -keysize 2048 \
-            -validity 3650 -dname "CN=Kairuma" > /dev/null 2>&1
-        printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=kairuma\n' \
+            -keypass "$pass" -alias escarlume -keyalg RSA -keysize 2048 \
+            -validity 3650 -dname "CN=Escarlume" > /dev/null 2>&1
+        printf 'storePassword=%s\nkeyPassword=%s\nkeyAlias=escarlume\n' \
             "$pass" "$pass" > "$dir/local.properties"
     fi
     unset LOCAL_TEST_JKS STORE_TEST_JKS

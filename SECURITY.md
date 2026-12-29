@@ -1,18 +1,18 @@
 # Segurança
 
-O Kairuma Chromium ainda está em construção. A compilação atual é uma prova do motor, não um lançamento final para uso diário.
+O Escarlume Chromium ainda está em construção. A compilação atual é uma prova do motor, não um lançamento final para uso diário.
 
 ## Relatar um problema
 
 Não publique detalhes de uma falha de segurança em issue aberta. Use o relato privado deste repositório:
 
-**[Relatar uma vulnerabilidade](https://github.com/redvampiro782/kairuma-chromium/security/advisories/new)**
+**[Relatar uma vulnerabilidade](https://github.com/redvampiro782/escarlume/security/advisories/new)**
 
 Inclua a versão ou o commit testado, o modelo do celular, a versão do Android e os passos para reproduzir. Uma página de teste pequena ajuda bastante.
 
 ## O que relatar aqui
 
-Problemas nas partes do Kairuma e nas mudanças deste fork sobre o Chromium, por exemplo:
+Problemas nas partes do Escarlume e nas mudanças deste fork sobre o Chromium, por exemplo:
 
 - navegação anônima, regras por site ou limpeza ao sair deixando dados para trás;
 - contorno de proteção contra rastreio ou fingerprint;
@@ -29,4 +29,4 @@ Somente a versão mais recente publicada neste repositório recebe correções. 
 
 ## Conferir um download
 
-Quando houver APK oficial do Kairuma Chromium, ele será publicado neste repositório com o código-fonte correspondente e o SHA-256 do arquivo. Não instale APK baixado de outro projeto achando que é o Kairuma.
+Quando houver APK oficial do Escarlume Chromium, ele será publicado neste repositório com o código-fonte correspondente e o SHA-256 do arquivo. Não instale APK baixado de outro projeto achando que é o Escarlume.

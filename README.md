@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/kairuma-rubi.png" width="150" alt="Urso de diamante vermelho rubi do Kairuma">
+<img src="assets/escarlume-rubi.png" width="150" alt="Urso de diamante vermelho rubi do Escarlume">
 
-# Kairuma Chromium
+# Escarlume Chromium
 
 **Launcher e navegador gigante em um app só.**
 
@@ -12,9 +12,9 @@ Home limpa, vidro escuro, rubi só no destaque e extensões de verdade por baixo
 
 ## O que é
 
-O Kairuma Chromium está sendo construído para juntar duas coisas sem virar um app genérico:
+O Escarlume Chromium está sendo construído para juntar duas coisas sem virar um app genérico:
 
-- **Launcher Kairuma** como tela inicial, com home limpa, meio livre para o papel de parede, Central de ferramentas, gestos e volume fino.
+- **Launcher Escarlume** como tela inicial, com home limpa, meio livre para o papel de parede, Central de ferramentas, gestos e volume fino.
 - **Navegador Chromium gigante** dentro do mesmo app, com extensões reais da Chrome Web Store e arquivos `.crx`.
 
 A compilação atual é a prova do motor. A identidade final, a launcher integrada e as ferramentas próprias entram nas próximas etapas, antes de qualquer entrega como produto final.
@@ -31,14 +31,14 @@ A compilação atual é a prova do motor. A identidade final, a launcher integra
 
 ## Estado
 
-- Repositório público do Kairuma Chromium.
+- Repositório público do Escarlume Chromium.
 - Build de prova do núcleo aberto em andamento no GitHub Actions.
-- Ainda não há APK final do Kairuma Chromium para baixar nesta página.
-- Não baixe APK de outro projeto achando que é o Kairuma: quando houver uma versão nossa, ela será publicada aqui com o código correspondente e o SHA-256.
+- Ainda não há APK final do Escarlume Chromium para baixar nesta página.
+- Não baixe APK de outro projeto achando que é o Escarlume: quando houver uma versão nossa, ela será publicada aqui com o código correspondente e o SHA-256.
 
 ## Origem e licença
 
-Este projeto é um fork do núcleo aberto [aerium-browser-core](https://github.com/aerium-browser/aerium-browser-core), construído sobre o Chromium. A origem é mantida nos créditos e nos avisos de licença, mas o produto em construção tem identidade própria: **Kairuma**, com nome, visual, launcher e ferramentas próprias. Nome, logo e pacote do projeto de origem não fazem parte da identidade final do Kairuma.
+Este projeto é um fork do núcleo aberto [aerium-browser-core](https://github.com/aerium-browser/aerium-browser-core), construído sobre o Chromium. A origem é mantida nos créditos e nos avisos de licença, mas o produto em construção tem identidade própria: **Escarlume**, com nome, visual, launcher e ferramentas próprias. Nome, logo e pacote do projeto de origem não fazem parte da identidade final do Escarlume.
 
 O código deste repositório segue a licença [GPL-3.0](LICENSE), e o Chromium mantém suas licenças próprias. Cada APK distribuído deve acompanhar o código-fonte correspondente neste repositório público.
 

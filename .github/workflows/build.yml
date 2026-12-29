@@ -45,7 +45,7 @@ permissions:
 env:
   AERIUM_FLAVOR: core
   AERIUM_UI_DIR: ''
-  AERIUM_APK_BASE: kairuma
+  AERIUM_APK_BASE: escarlume
   AERIUM_CHECKPOINT_KEY: ${{ secrets.AERIUM_CHECKPOINT_KEY }}
   NINJA_JOBS: ${{ inputs.jobs }}
   AERIUM_KIND: ${{ inputs.kind || 'beta' }}
