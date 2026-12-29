@@ -1,145 +1,47 @@
 <div align="center">
 
-<img src="https://aeriumbrowser.com/brand/product_logo_256.png" width="110" alt="Aerium">
+<img src="assets/kairuma-rubi.png" width="150" alt="Urso de diamante vermelho rubi do Kairuma">
 
-# Aerium
+# Kairuma Chromium
 
-**The Android browser that runs Chrome extensions.**
+**Launcher e navegador gigante em um app só.**
 
-uBlock Origin Lite and Chrome Web Store extensions, on current Chromium.
-
-<a href="https://github.com/aerium-browser/aerium-browser-core/releases/latest"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/aerium.svg" height="22" alt="Aerium version"></a>
-<a href="https://github.com/aerium-browser/aerium-browser-core/releases"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/downloads.svg" height="22" alt="Downloads"></a>
-<a href="https://chromiumdash.appspot.com/releases?platform=Android"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/chromium.svg" height="22" alt="Latest Chromium"></a>
-<a href="https://github.com/aerium-browser/aerium-browser-core/stargazers"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/stars.svg" height="22" alt="Stars"></a>
-<a href="LICENSE"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/license.svg" height="22" alt="License"></a>
-<a href="#checked-on-every-release"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/exodus.svg" height="22" alt="Exodus Privacy trackers"></a>
-<a href="https://aeriumbrowser.com/virustotal/"><img src="https://raw.githubusercontent.com/aerium-browser/aerium-browser-core/badges/virustotal.svg" height="22" alt="VirusTotal"></a>
-
-<a href="https://play.google.com/store/apps/details?id=com.aeriumbrowser.android"><img src="badges/google-play.png" height="56" alt="Get it on Google Play"></a>&nbsp;
-<a href="https://dl.aeriumbrowser.com/aerium/latest.apk"><img src="badges/download-apk.svg" height="56" alt="Download the APK"></a>&nbsp;
-<a href="https://aeriumbrowser.com"><img src="badges/website.svg" height="56" alt="Visit the website"></a>
-
-<a href="https://alternativeto.net/software/aerium-browser/about/?utm_source=badge&utm_medium=referral"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" height="48" alt="Aerium on AlternativeTo"></a>
-
-<br>
-
-<img src="screenshots/extensions.webp" width="160" alt="Desktop extensions on your phone">&nbsp;
-<img src="screenshots/tabs.webp" width="160" alt="Tabs on top, like on a computer">&nbsp;
-<img src="screenshots/toolbar.webp" width="160" alt="Build your own toolbar">&nbsp;
-<img src="screenshots/settings-guard.webp" width="160" alt="Privacy in one tap with Aerium Guard">
+Home limpa, vidro escuro, rubi só no destaque e extensões de verdade por baixo.
 
 </div>
 
-<br>
+## O que é
 
-## Why Aerium
+O Kairuma Chromium está sendo construído para juntar duas coisas sem virar um app genérico:
 
-Aerium is built straight from Chromium's own source, not on top of Vanadium, another browser or a fork. Nothing sits in between, so when a new Chromium version comes out, Aerium moves to it right away instead of waiting for another project to catch up first. That keeps Aerium on the same Chromium version as Chrome itself.
+- **Launcher Kairuma** como tela inicial, com home limpa, meio livre para o papel de parede, Central de ferramentas, gestos e volume fino.
+- **Navegador Chromium gigante** dentro do mesmo app, com extensões reais da Chrome Web Store e arquivos `.crx`.
 
-## Aerium Vault
+A compilação atual é a prova do motor. A identidade final, a launcher integrada e as ferramentas próprias entram nas próximas etapas, antes de qualquer entrega como produto final.
 
-A free password manager from the same team. It keeps your passwords, passkeys and two-factor codes on your own devices, with no account. Get it for Android, Windows, Linux, macOS and your browser at [vault.aeriumbrowser.com](https://vault.aeriumbrowser.com). Vault Sync, an optional add-on that keeps your devices in step, costs [$5 for one year](https://vault.aeriumbrowser.com/sync/), with no auto-renewal.
+## Ferramentas planejadas
 
-Vault uses quantum-safe encryption, with the latest quantum encryption updates applied as of December 2026. The app never connects to the internet, on your phone or your computer. The Android app doesn't even declare the internet permission in its manifest, and neither does the Mac app in its entitlements. On Linux, the part that holds your vault locks itself out of the network, and the Windows app has no code for connecting. Only Vault Sync, a separate app, goes online, and it connects to four places only: your own devices on your local Wi-Fi, your own server if you set one up, vault.aeriumbrowser.com to check the license and dl.aeriumbrowser.com to keep both apps up to date.
+- Extensões reais, com um kit inicial removível escolhido pelo usuário.
+- **Ferramentas do Rubi**: download em faixas com porcentagem, baixar mídia segurando o dedo, clonar site em ZIP e limpar rastreio de link.
+- **Posturas do Rubi**: Muralha, Equilíbrio e Brisa, ligando conjuntos de extensões e DNS em um toque.
+- **Lâminas do Rubi**: scripts próprios para deixar páginas do jeito do usuário.
+- Ponte entre launcher e navegador: aba virando atalho na home, download aparecendo na Central e gesto abrindo a aba certa.
+- Modo Bolso, abas em repouso, navegação anônima, backup e laboratório interno de inspeção de página.
+- DNS seguro com opções escolhidas pelo usuário.
 
-We don't recommend the password managers built into browsers. They often open together with your computer, so malware that gets in can read every saved password at once. Aerium Vault is more like a closed box: a separate app with its own lock and quantum-safe encryption.
+## Estado
 
-Vault is closed source, which makes copycats and modified versions harder. That isn't what protects your passwords, though. The encryption does, and we've published [how it works](https://vault.aeriumbrowser.com/security/). You can also [check for yourself](https://vault.aeriumbrowser.com/#check) that the app never goes online. We never recommend installing modified apps, because whoever changes one can easily hide malware in it. Buying Vault Sync helps us protect people's privacy, and it supports the Aerium browser project too.
+- Repositório público do Kairuma Chromium.
+- Build de prova do núcleo aberto em andamento no GitHub Actions.
+- Ainda não há APK final do Kairuma Chromium para baixar nesta página.
+- Não baixe APK de outro projeto achando que é o Kairuma: quando houver uma versão nossa, ela será publicada aqui com o código correspondente e o SHA-256.
 
-## Compared with other browsers
+## Origem e licença
 
-| | **Aerium** | Brave | Vivaldi | Cromite | Chrome |
-|---|:---:|:---:|:---:|:---:|:---:|
-| Chrome Web Store extensions | ✓ | ✗ | Partly | Flag only | ✗ |
-| Fingerprint protection | ✓ | ✓ | ✗ | Partly | ✗ |
-| No Google services or telemetry | ✓ | Usage stats | Own services | ✓ | ✗ |
-| Nothing extra bundled | ✓ | ✗ | ✗ | ✓ | ✗ |
-| Private tabs with per site rules | ✓ | ✗ | ✗ | ✗ | ✗ |
+Este projeto é um fork do núcleo aberto [aerium-browser-core](https://github.com/aerium-browser/aerium-browser-core), construído sobre o Chromium. A origem é mantida nos créditos e nos avisos de licença, mas o produto em construção tem identidade própria: **Kairuma**, com nome, visual, launcher e ferramentas próprias. Nome, logo e pacote do projeto de origem não fazem parte da identidade final do Kairuma.
 
-<sub>As of November 2026. These browsers change often, so check their own documentation.</sub>
+O código deste repositório segue a licença [GPL-3.0](LICENSE), e o Chromium mantém suas licenças próprias. Cada APK distribuído deve acompanhar o código-fonte correspondente neste repositório público.
 
-**Extensions.** Install from the Chrome Web Store, or a `.crx` from GitHub. Open any extension from the toolbar, choose which ones also run in Aerogel, and their popups fit the screen.
+## Compilação
 
-**Privacy.** Aerium Guard modes in one tap, a different fingerprint every session in Privacy mode, Global Privacy Control on every request, tracking parameters stripped from links, redirect trackers and AMP skipped, cookie banners rejected when you ask, stricter site isolation, and Google's background services switched off.
-
-**Aerogel.** Private tabs with their own window, per site rules for what gets deleted, and links from other apps can open there by default.
-
-**Yours to customize.** Address bar on top or bottom, a toolbar you build button by button with an optional second row, your own menu order, desktop style tabs, true black dark mode, alternate app icons and a home screen widget in three sizes.
-
-**Made for daily use.** Search shortcuts for your favorite sites, an address bar that always shows the site name in full, sleeping tabs to save battery, a mobile data saver, a video player made for phones, backup and restore with your extensions, and an update check that never installs anything without asking.
-
-## Install
-
-### Google Play
-
-Aerium is available on [Google Play](https://play.google.com/store/apps/details?id=com.aeriumbrowser.android). Updates arrive automatically through the Play Store.
-
-### APK
-
-[Download the latest APK](https://dl.aeriumbrowser.com/aerium/latest.apk), or pick one from the [releases page](https://github.com/aerium-browser/aerium-browser-core/releases). They are the same ones Google Play delivers, so the two can update each other. New versions reach Google Play first.
-
-Check the signing certificate's SHA-256 fingerprint, for example with [AppVerifier](https://github.com/soupslurpr/AppVerifier).
-
-On Android 16 and older:
-
-```
-BD:ED:28:12:DF:1D:31:54:C0:1A:E7:13:89:D4:52:D9:21:00:02:00:D4:66:C1:90:4D:9A:DF:A8:45:68:5D:D4
-```
-
-On Android 17 and newer there are two, one classical and one post-quantum:
-
-```
-FC:20:0D:57:1C:59:12:E3:8D:02:A2:CB:82:21:F3:2C:F4:79:34:20:2E:61:2D:CA:76:B5:1E:07:3C:FB:27:4B
-DF:97:B4:42:2A:8E:3B:D4:88:BA:31:C3:29:4A:25:91:BA:74:BC:1F:DF:CB:34:D0:AC:03:B8:81:56:69:3A:4D
-```
-
-### Checked on every release
-
-When a release is published, a [workflow](.github/workflows/checks.yml) downloads its APK and checks it in the open:
-
-- [Exodus Privacy](https://exodus-privacy.eu.org) scans it for trackers
-- [VirusTotal](https://www.virustotal.com) scans it with dozens of antivirus engines
-- the results, the APK's SHA-256 checksum and a link to the run are added to the release notes
-
-### First start
-
-Pick uBlock Origin Lite during setup, or add any extension from the Chrome Web Store. The store opens in its desktop layout by itself.
-
-## How it's built
-
-This repository is the open core: Chromium plus every engine change Aerium makes.
-
-The patches go onto Chromium's own source from `chromium.googlesource.com`, pinned in [`chromium.pin`](chromium.pin). No other browser sits in between, so a new Chromium release never waits on anyone else.
-
-```
-patches/     Chromium edits, one feature per patch
-defaults/    every changed default in one table
-api/         the interface the app is built on
-bridge/      its engine side
-build.sh     fetch, patch, compile
-```
-
-Fork it and run the **Build** workflow, it builds on GitHub runners and resumes on its own. Or run `./build.sh` on Linux.
-
-## What's next
-
-Aerium already does what we set out to build. From here the work goes into keeping it fast, stable and on the newest Chromium security updates, and into bringing it to more platforms. We don't take feature requests.
-
-**Why no feature requests?** Chromium isn't just an ordinary app. It's closer to an operating system: tens of millions of lines of code, about as many as the whole Linux kernel, that run whatever a website sends to your phone. New security holes are found all the time, so it needs security updates very often, and those have to reach you quickly. Every extra feature has to be carried over, tested and repaired with each of those updates, which slows them down. Keeping Aerium focused is what keeps it up to date.
-
-**Solid, not popular.** We don't run advertising campaigns, and we won't. We aren't trying to make Aerium the most popular browser. We want it to be the most solid one, and that's where all our work goes.
-
-## Found a bug?
-
-Write to [support@aeriumbrowser.com](mailto:support@aeriumbrowser.com) with your Aerium version, your phone and Android version, and the steps to repeat it. If it also happens in Chrome, please report it to [Chromium](https://issues.chromium.org/issues) instead.
-
-To send us encrypted email, use our [public PGP key](https://keys.openpgp.org/vks/v1/by-fingerprint/03FB25668A192F56881E1685BCE33214E28D61DA). Its fingerprint is `03FB 2566 8A19 2F56 881E 1685 BCE3 3214 E28D 61DA`.
-
-### Official channels
-
-Aerium is only published on GitHub, at [aeriumbrowser.com](https://aeriumbrowser.com) and on Google Play. We don't run ads and have no official accounts on any social networks. Posts elsewhere come from users, not from us. Download Aerium only from these sources.
-
-## License
-
-[GPLv3](LICENSE). Chromium keeps its BSD license. The Aerium name and logo are trademarks of Aerium Browser, see [NOTICE](NOTICE). Security reports go through [SECURITY.md](SECURITY.md).
+A compilação roda pelo workflow **Build** do GitHub Actions, em etapas retomáveis, porque compilar o Chromium completo é pesado demais para uma máquina comum. A configuração atual compila somente o núcleo aberto, sem depender da camada privada de interface do projeto de origem.
