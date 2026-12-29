@@ -78,7 +78,7 @@ index 2341f1d6adefedf4c080a56e5e4558d2426606f7..0f148f8c89dd6f40e45438fa554e8d60
 -        customTabIntent.intent.setData(Uri.parse(url));
 +        String target =
 +                url.startsWith("https://support.google.com/")
-+                        ? "https://aeriumbrowser.com/"
++                        ? "https://github.com/redvampiro782/kairuma-chromium"
 +                        : url;
 +        customTabIntent.intent.setData(Uri.parse(target));
          Intent intent =
@@ -94,7 +94,7 @@ index b2efe1f4727f29e96c95da3033f9f9069769cd9d..6ea23aaf900e4a2f5ae89ae0b85dff70
  public class HelpAndFeedbackLauncherImpl implements HelpAndFeedbackLauncher {
 -    protected static final String FALLBACK_SUPPORT_URL =
 -            "https://support.google.com/chrome/topic/6069782";
-+    protected static final String FALLBACK_SUPPORT_URL = "https://aeriumbrowser.com/";
++    protected static final String FALLBACK_SUPPORT_URL = "https://github.com/redvampiro782/kairuma-chromium";
  
      private static @Nullable ProfileKeyedMap<HelpAndFeedbackLauncher> sProfileToLauncherMap;
      private final HelpAndFeedbackLauncherDelegate mDelegate;
@@ -175,7 +175,7 @@ index c8bde1b98abb4c4deddf48e5861b0e879136f7f9..27290753fb70234534d62659642969ec
  public interface HelpAndFeedbackLauncherDelegate {
      String TAG = "HelpAndFeedback";
 -    String FALLBACK_SUPPORT_URL = "https://support.google.com/chrome/topic/6069782";
-+    String FALLBACK_SUPPORT_URL = "https://aeriumbrowser.com/";
++    String FALLBACK_SUPPORT_URL = "https://github.com/redvampiro782/kairuma-chromium";
      String P_LINK_URL_PREFIX = "https://support.google.com/chrome/?p=";
  
      /**

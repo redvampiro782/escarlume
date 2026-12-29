@@ -45,15 +45,10 @@ permissions:
 env:
   AERIUM_FLAVOR: core
   AERIUM_UI_DIR: ''
-  AERIUM_APK_BASE: aerium
+  AERIUM_APK_BASE: kairuma
   AERIUM_CHECKPOINT_KEY: ${{ secrets.AERIUM_CHECKPOINT_KEY }}
-  AERIUM_STARTPAGE_TOKEN: ${{ secrets.STARTPAGE_TOKEN }}
   NINJA_JOBS: ${{ inputs.jobs }}
   AERIUM_KIND: ${{ inputs.kind || 'beta' }}
-  TELEGRAM_BOT_TOKEN: ${{ inputs.kind != 'release' && secrets.TELEGRAM_BOT_TOKEN || '' }}
-  TELEGRAM_CHAT_ID: ${{ inputs.kind != 'release' && secrets.TELEGRAM_CHAT_ID || '' }}
-  TELEGRAM_API_ID: ${{ inputs.kind != 'release' && secrets.TELEGRAM_API_ID || '' }}
-  TELEGRAM_API_HASH: ${{ inputs.kind != 'release' && secrets.TELEGRAM_API_HASH || '' }}
 
 concurrency:
   group: full-${{ inputs.arch || 'arm64' }}-build-${{ github.ref }}
