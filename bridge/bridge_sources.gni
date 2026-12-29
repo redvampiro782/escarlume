@@ -13,6 +13,7 @@ aerium_bridge_java_sources = [
   "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/BrowsingDataImpl.java",
   "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/CoreImpl.java",
   "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/CoreService.java",
+  "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/EscarlumeTools.java",
   "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/ExtensionsImpl.java",
   "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/InlineSurface.java",
   "//aerium/bridge/java/src/com/aeriumbrowser/android/bridge/MenuSurface.java",

@@ -55,7 +55,7 @@ public final class MenuSurface implements AppMenuSheet.Presenter {
         if (!overview && !holds(sPageMenu, items)) return null;
         SurfaceFactory factory = AeriumUi.surface(Slot.MENU);
         Activity activity = ContextUtils.activityFromContext(context);
-        if (factory == null || activity == null || activity.isFinishing()) return null;
+        if (activity == null || activity.isFinishing()) return null;
         Tab tab = activity instanceof ChromeActivity chrome ? chrome.getActivityTab() : null;
         Sheet sheet =
                 new Sheet(
@@ -64,7 +64,10 @@ public final class MenuSurface implements AppMenuSheet.Presenter {
                         items,
                         host,
                         overview);
-        View view = factory.create(activity, sheet);
+        View view =
+                factory == null
+                        ? EscarlumeTools.create(activity, tab, () -> sheet.close())
+                        : factory.create(activity, sheet);
         if (view == null) return null;
         sheet.dialog().setOnDismissListener(dialog -> host.dismissed());
         sheet.present(view, SurfaceDialog.isNight(activity), false);
